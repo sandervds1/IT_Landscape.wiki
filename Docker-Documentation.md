@@ -32,34 +32,42 @@ Voor linux gebruikers is het iets ingewikkelder en werken we met commando's op d
 
 `sudo apt-get update
 `
+
 2. Installeer vereiste pakketten
 
 `sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
 `
+
 3. Voeg de officiële GPG-sleutel van Docker toe
 
 `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 `
+
 4. Stel de Docker-repository in
 
 `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
 `
+
 5. Werk de pakketdatabase opnieuw bij
 
 `sudo apt-get update
 `
+
 6. Installeer Docker
 
 `sudo apt-get install docker-ce
 `
+
 7. Start en schakel Docker in
 
 `sudo systemctl start docker
 `
+
 8. Installatie verifiëren
 
 `docker --version
 `
+
 ## MacOs
 
 ## Docker Desktop voor Mac downloaden
