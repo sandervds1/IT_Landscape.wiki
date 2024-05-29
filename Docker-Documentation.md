@@ -111,6 +111,7 @@ Het docker ps commando wordt gebruikt om actieve (lopende) containers weer te ge
 
 `docker ps [opties]
 `
+
 docker images
 
 * Wordt gebruikt voor
@@ -131,7 +132,7 @@ Een Dockerfile is een tekstbestand met instructies die Docker gebruikt om een im
 2. Bouw de Docker-image: Gebruik het docker build commando om de image te bouwen op basis van de Dockerfile.
 3. Gebruik de Docker-image: Na het bouwen kun je de image gebruiken om containers te starten.
 
-Voorbeeld
+## Voorbeeld
 
 ## Wat is een docker compose
 
