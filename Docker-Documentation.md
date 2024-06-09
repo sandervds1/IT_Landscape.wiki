@@ -122,10 +122,6 @@ Het Docker images commando wordt gebruikt om alle lokaal opgeslagen Docker image
 
 `Docker images [opties]
 `
-## Wat is een Dockerfile
-
-Een Dockerfile is een tekstbestand met instructies die Docker gebruikt om een image te bouwen. Het definieert de stappen die nodig zijn om een omgeving op te zetten, afhankelijkheden te installeren, configuraties toe te passen en de uiteindelijke applicatie uit te voeren. Door een Dockerfile te gebruiken, kun je de gehele Build-omgeving automatiseren en consistent maken.
-
 ## Hoe wordt een Dockerfile gebruikt om Docker-images aan te maken?
 
 1. Schrijf een Dockerfile: Dit bestand bevat de instructies voor het bouwen van de image.
