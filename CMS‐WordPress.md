@@ -1,7 +1,35 @@
 # Wordpress
+### Waarom Wordpress?
+WordPress is bekend om zijn gebruiksvriendelijkheid en flexibiliteit. 
 
-## Maak een docker compose
+### editors
+* Classic editor
 
+Dit is de traditionele "What You See Is What You Get" editor de tekstwerking werkt een beetje zoals word.
+
+* Gutenberg Block editor
+
+Dit is een moderne editor, deze werkt met een blok structuur waar gerbuikers content mee kunnen bouwen zoals tekst, afbeeldingen, video's, etc.
+
+### achterliggende programmeer taal
+
+WordPress is voornamelijk geschreven in PHP en gebruikt een MySQL of MariaDB database voor de opslag van gegevens. Het maakt ook gebruik van HTML, CSS en JavaScript voor de front-end presentatie.
+
+### Populaire websites die WordPress gebruiken
+
+* The New Yorker: Een toonaangevend Amerikaans tijdschrift.
+* BBC America: De Amerikaanse tak van de BBC.
+* The Official Star Wars Blog: Het officiële blog van de Star Wars franchise.
+* TechCrunch: Een prominente technologie-nieuwswebsite.
+
+##Instructies
+
+In deze tutorial ga ik ervan uit dat docker geïnstalleerd is.
+Indien dit niet zo is vindt u de tutorial [hier](https://github.com/sandervds1/IT_Landscape/wiki/Docker-Documentation)
+
+### Maak een docker compose
+* open vs code.
+* maak een nieuw bestand en noem deze 'docker-compose.yml'.
 
 ```yaml
 version: "3.8"
@@ -36,3 +64,11 @@ volumes:
   db_data:
 ```
 
+### Start de containers
+
+* open cmd.
+* navigeer naar de directory waar je de 'docker-compose.yml' hebt opgeslagen
+* type het volgende commando
+
+`docker-compose up -d
+`
