@@ -128,8 +128,6 @@ Het Docker images commando wordt gebruikt om alle lokaal opgeslagen Docker image
 2. Bouw de Docker-image: Gebruik het Docker build commando om de image te bouwen op basis van de Dockerfile.
 3. Gebruik de Docker-image: Na het bouwen kun je de image gebruiken om containers te starten.
 
-## Voorbeeld
-
 ## Wat is een Docker Compose
 
 Docker Compose is een tool waarmee je meerdere Docker-containers kunt definiëren, configureren en beheren als één enkel applicatiesysteem. Met Docker Compose kun je eenvoudig een omgeving opzetten en verschillende services, zoals databases, webapplicaties, enz., samen laten werken.
@@ -144,5 +142,3 @@ Docker Compose is een tool waarmee je meerdere Docker-containers kunt definiëre
 
 3. Beheer de omgeving: Met Docker Compose kun je eenvoudig de status van de containers controleren, logs bekijken, containers stoppen of verwijderen, 
   enz. Dit maakt het beheer van complexe applicatieomgevingen veel eenvoudiger.
-
-## Voorbeeld
