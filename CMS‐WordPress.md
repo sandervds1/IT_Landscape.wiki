@@ -9,7 +9,7 @@ Dit is de traditionele "What You See Is What You Get" editor de tekstwerking wer
 
 * Gutenberg Block editor
 
-Dit is een moderne editor, deze werkt met een blok structuur waar gerbuikers content mee kunnen bouwen zoals tekst, afbeeldingen, video's, etc.
+Dit is een moderne editor, deze werkt met een blok structuur waar gebruikers content mee kunnen bouwen zoals tekst, afbeeldingen, video's, etc.
 
 ### achterliggende programmeer taal
 
@@ -63,6 +63,7 @@ volumes:
   wordpress_data:
   db_data:
 ```
+![Schermafbeelding 2024-05-29 201042](https://github.com/sandervds1/IT_Landscape/assets/122778059/dfef696a-3f8d-486a-883c-1f8651129db5)
 
 ### Start de containers
 
@@ -72,3 +73,18 @@ volumes:
 
 `docker-compose up -d
 `
+![cmd](https://github.com/sandervds1/IT_Landscape/assets/122778059/c47d004f-6db5-44fe-878a-3f89a9f467e2)
+
+### Wordpress openen
+
+* Zorg dat in de docker applicatie de juiste containers en images runnen
+* Open een webbrowser en ga naar 'http://localhost:8000'.
+* Volg de installatie-instructies om WordPress te configureren.
+
+![dashboard](https://github.com/sandervds1/IT_Landscape/assets/122778059/fa49b99b-08ad-49b5-8408-bda591144b60)
+
+### problemen
+bij problemen kan je altijd terecht bij de volgende sites
+* [Wordpress codex](https://codex.wordpress.org/)
+* [Wordpress support forum](https://wordpress.org/support/forums/)
+
