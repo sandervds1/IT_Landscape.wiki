@@ -2,7 +2,7 @@
 ### Waarom Wordpress
 WordPress is bekend om zijn gebruiksvriendelijkheid en flexibiliteit. 
 
-### editors
+### Editors
 * Classic editor
 
 Dit is de traditionele "What You See Is What You Get" editor de tekstwerking werkt een beetje zoals word.
@@ -11,7 +11,7 @@ Dit is de traditionele "What You See Is What You Get" editor de tekstwerking wer
 
 Dit is een moderne editor, deze werkt met een blok structuur waar gebruikers content mee kunnen bouwen zoals tekst, afbeeldingen, video's, etc.
 
-### achterliggende programmeer taal
+### Achterliggende programmeer taal
 
 WordPress is voornamelijk geschreven in PHP en gebruikt een MySQL of MariaDB database voor de opslag van gegevens. Het maakt ook gebruik van HTML, CSS en JavaScript voor de front-end presentatie.
 
@@ -83,7 +83,7 @@ volumes:
 
 ![dashboard](https://github.com/sandervds1/IT_Landscape/assets/122778059/fa49b99b-08ad-49b5-8408-bda591144b60)
 
-## problemen
+## Problemen
 
 bij problemen kan je altijd terecht bij de volgende sites
 * [Wordpress codex](https://codex.wordpress.org/)
@@ -109,6 +109,6 @@ Je kan gepaste thema's toevoegen.
 * Geef de pagina een titel, bijvoorbeeld "CV".
 * Gebruik de Gutenberg Block Editor om secties toe te voegen zoals werkervaring, opleiding, vaardigheden, enz.
 
-### publiceer de pg
+### Publiceer de pg
 
 * Als je tevreden bent met het resultaat, klik op '**Publish**'.
