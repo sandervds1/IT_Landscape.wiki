@@ -22,7 +22,7 @@ WordPress is voornamelijk geschreven in PHP en gebruikt een MySQL of MariaDB dat
 * The Official Star Wars Blog: Het officiële blog van de Star Wars franchise.
 * TechCrunch: Een prominente technologie-nieuwswebsite.
 
-##Instructies
+## Instructies
 
 In deze tutorial ga ik ervan uit dat docker geïnstalleerd is.
 Indien dit niet zo is vindt u de tutorial [hier](https://github.com/sandervds1/IT_Landscape/wiki/Docker-Documentation)
