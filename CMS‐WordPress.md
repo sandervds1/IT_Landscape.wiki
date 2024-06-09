@@ -89,7 +89,7 @@ bij problemen kan je altijd terecht bij de volgende sites
 * [Wordpress codex](https://codex.wordpress.org/)
 * [Wordpress support forum](https://wordpress.org/support/forums/)
 
-## CV voorbeekd
+## CV voorbeeld
 
 Als voorbeeld ga ik uitleggen hoe je een cv pagina maakt in wordpress
 
