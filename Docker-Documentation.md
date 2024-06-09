@@ -6,7 +6,7 @@ Docker is een platform dat is ontworpen om het maken, implementeren en beheren v
 ## Docker concepten
 
 ### containers
-Containers zijn software paketten die alles bevatten om een stuk software te kunnen uitvoeren. DIt zorgt ervoor dat de softwarae consistent werkt, ongeacht de omgeving.
+Containers zijn software paketten die alles bevatten om een stuk software te kunnen uitvoeren. Dit zorgt ervoor dat de software consistent werkt, ongeacht de omgeving.
 
 ### images
 Een Docker-image is een "alleen-lezen" sjabloon die de code van de applicatie bevat, samen met de benodigde bibliotheken, afhankelijkheden en configuratiebestanden om deze te draaien. Images kunnen gebaseerd zijn op andere images, waardoor gelaagde en herbruikbare componenten mogelijk zijn.
@@ -17,7 +17,7 @@ Een Dockerfile is een tekstbestand dat een reeks instructies bevat over hoe een 
 ### Docker Hub
 Docker Hub is een cloud-gebaseerde repository waar Docker-gebruikers containerimages kunnen opslaan en delen. Het bevat officiële images voor populaire software, door de community bijgedragen images, en privé repositories voor persoonlijk gebruik.
 
-## Installatie instrucites
+## Installatie instrucities
 ### Windows
 
 * Ga naar de Docker Desktop voor Windows [downloadpagina](https://www.docker.com/products/docker-desktop/)
@@ -87,18 +87,18 @@ Voor linux gebruikers is het iets ingewikkelder en werken we met commando's op d
 
 Het docker run commando wordt gebruikt om een nieuwe container te starten.
 
-* Hoe hebruik je het
+* Hoe hergebruik je het
 
-`docker run [opties] image [commando] [argumenten]
+`Docker run [opties] image [commando] [argumenten]
 `
-### Docker build
+### Docker Build
 * Wordt gebruikt voor
 
-Het docker build commando wordt gebruikt om een nieuwe image te maken op basis van een Dockerfile.
+Het Docker build commando wordt gebruikt om een nieuwe image te maken op basis van een Dockerfile.
 
-* Hoe hebruik je het
+* Hoe hergebruik je het
 
-`docker build [opties] pad-naar-dockerfile
+`Docker build [opties] pad-naar-dockerfile
 `
 
 ### Docker ps
@@ -107,34 +107,34 @@ Het docker build commando wordt gebruikt om een nieuwe image te maken op basis v
 
 Het docker ps commando wordt gebruikt om actieve (lopende) containers weer te geven.
 
-* Hoe hebruik je het
+* Hoe hergebruik je het
 
 `docker ps [opties]
 `
 
-docker images
+Docker images
 
 * Wordt gebruikt voor
 
-Het docker images commando wordt gebruikt om alle lokaal opgeslagen Docker images weer te geven.
+Het Docker images commando wordt gebruikt om alle lokaal opgeslagen Docker images weer te geven.
 
-* Hoe hebruik je het
+* Hoe hergebruik je het
 
-`docker images [opties]
+`Docker images [opties]
 `
 ## Wat is een Dockerfile
 
-Een Dockerfile is een tekstbestand met instructies die Docker gebruikt om een image te bouwen. Het definieert de stappen die nodig zijn om een omgeving op te zetten, afhankelijkheden te installeren, configuraties toe te passen en de uiteindelijke applicatie uit te voeren. Door een Dockerfile te gebruiken, kun je de gehele build-omgeving automatiseren en consistent maken.
+Een Dockerfile is een tekstbestand met instructies die Docker gebruikt om een image te bouwen. Het definieert de stappen die nodig zijn om een omgeving op te zetten, afhankelijkheden te installeren, configuraties toe te passen en de uiteindelijke applicatie uit te voeren. Door een Dockerfile te gebruiken, kun je de gehele Build-omgeving automatiseren en consistent maken.
 
 ## Hoe wordt een Dockerfile gebruikt om Docker-images aan te maken?
 
 1. Schrijf een Dockerfile: Dit bestand bevat de instructies voor het bouwen van de image.
-2. Bouw de Docker-image: Gebruik het docker build commando om de image te bouwen op basis van de Dockerfile.
+2. Bouw de Docker-image: Gebruik het Docker build commando om de image te bouwen op basis van de Dockerfile.
 3. Gebruik de Docker-image: Na het bouwen kun je de image gebruiken om containers te starten.
 
 ## Voorbeeld
 
-## Wat is een docker compose
+## Wat is een Docker Compose
 
 Docker Compose is een tool waarmee je meerdere Docker-containers kunt definiëren, configureren en beheren als één enkel applicatiesysteem. Met Docker Compose kun je eenvoudig een omgeving opzetten en verschillende services, zoals databases, webapplicaties, enz., samen laten werken.
 
@@ -143,7 +143,7 @@ Docker Compose is een tool waarmee je meerdere Docker-containers kunt definiëre
 1. Definieer services: Creëer een docker-compose.yml bestand waarin je de verschillende services definieert die je wilt draaien. Elke service heeft zijn 
    eigen configuratie, zoals het gebruikte image, netwerkinstellingen, volumes, enz.
 
-2. Start de omgeving: Gebruik het docker-compose up commando om de omgeving te starten op basis van de configuratie in het docker-compose.yml bestand. 
+2. Start de omgeving: Gebruik het `docker-compose up` commando om de omgeving te starten op basis van de configuratie in het docker-compose.yml bestand. 
    Docker Compose zorgt automatisch voor het opzetten van de containers en het verbinden van de services.
 
 3. Beheer de omgeving: Met Docker Compose kun je eenvoudig de status van de containers controleren, logs bekijken, containers stoppen of verwijderen, 
