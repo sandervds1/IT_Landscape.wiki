@@ -1,5 +1,5 @@
 # Wordpress
-### Waarom Wordpress?
+### Waarom Wordpress
 WordPress is bekend om zijn gebruiksvriendelijkheid en flexibiliteit. 
 
 ### editors
@@ -29,7 +29,7 @@ Indien dit niet zo is vindt u de tutorial [hier](https://github.com/sandervds1/I
 
 ### Maak een docker compose
 * open vs code.
-* maak een nieuw bestand en noem deze 'docker-compose.yml'.
+* maak een nieuw bestand en noem deze '**docker-compose.yml**'.
 
 ```yaml
 version: "3.8"
@@ -68,7 +68,7 @@ volumes:
 ### Start de containers
 
 * open cmd.
-* navigeer naar de directory waar je de 'docker-compose.yml' hebt opgeslagen
+* navigeer naar de directory waar je de '**docker-compose.yml**' hebt opgeslagen
 * type het volgende commando
 
 `docker-compose up -d
@@ -83,8 +83,32 @@ volumes:
 
 ![dashboard](https://github.com/sandervds1/IT_Landscape/assets/122778059/fa49b99b-08ad-49b5-8408-bda591144b60)
 
-### problemen
+## problemen
+
 bij problemen kan je altijd terecht bij de volgende sites
 * [Wordpress codex](https://codex.wordpress.org/)
 * [Wordpress support forum](https://wordpress.org/support/forums/)
 
+## CV voorbeekd
+
+Als voorbeeld ga ik uitleggen hoe je een cv pagina maakt in wordpress
+
+* Log in op je WordPress dashboard.
+
+### Thema
+
+Je kan gepaste thema's toevoegen.
+
+* Ga naar '**Appearance > Themes**'.
+* Klik op '**Add New**' en zoek naar een geschikt thema
+* Installeer en activeer het thema.
+
+### Nieuwe pagina
+
+* Ga naar '**Pages > Add New**'.
+* Geef de pagina een titel, bijvoorbeeld "CV".
+* Gebruik de Gutenberg Block Editor om secties toe te voegen zoals werkervaring, opleiding, vaardigheden, enz.
+
+### publiceer de pg
+
+* Als je tevreden bent met het resultaat, klik op '**Publish**'.
